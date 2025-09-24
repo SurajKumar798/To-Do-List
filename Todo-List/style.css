@@ -1,0 +1,154 @@
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+.header-container{
+    padding: 0 60px;
+}
+.heading{
+    font-size: 64px;
+    font-weight: 700;
+    text-align: center;
+    margin: 20px 0;
+}
+.input-field{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 5px;
+}
+.task-details{
+    width: 35%;
+    height: 60px;
+    padding: 10px;
+    min-width: 280px;
+    border: 2px solid black;
+    font-size: 24px;
+    font-weight: 400;
+}
+.date{
+    width: 25%;
+    height: 60px;
+    padding: 10px;
+    min-width: 135px;
+    border: 2px solid black;
+    font-family: sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+#priority{
+    width: 22%;
+    height: 60px;
+    padding: 10px;
+    min-width: 135px;
+    border: 2px solid black;
+    font-size: 24px;
+    font-weight: 400;
+}
+#add-btn{
+    width: 14%;
+    height: 60px;
+    padding: 10px;
+    min-width: 120px;
+    border: 1px solid black;
+    font-family: sans-serif;
+    background-color: black;
+    color: white;
+    font-size: 24px;
+    font-weight: 400;
+}
+.small-heading{
+    font-size: 32px;
+    margin: 40px 0px;
+    font-weight: 600;
+}
+.box-container-1, .box-container-2, .box-container-3{
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 0px 17px;
+}
+.today-todo-container, .future-todo-container, .complete-todo-container{
+   margin-left: 58px;
+}
+.box_body1, .box_body2{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding: 20px;
+    border-radius: 10px;
+    gap: 15px;
+    align-items: center;
+    font-size: 24px;
+    font-weight: 400;
+}
+.box_body2{
+    border: 2px solid black;
+}
+.box_body1{
+    background-color: black;
+    color: white;
+}
+.body_item1{
+    width: 300px;
+}
+.colored-image{
+    filter: hue-rotate(90deg);
+}
+.complete_todo{
+    margin-bottom: 20px;
+}
+.body-item3{
+    width: 95px;
+}
+@media screen and (max-width: 920px){
+    .heading{
+        font-size: 32px;
+        margin: 20px 0px;
+    }
+    .task-details{
+        width: 50%;
+    }
+    #add-btn{
+        width: 100%;
+    }
+}
+@media screen and (max-width: 620px){
+   #priority{
+     width: 50%;
+     height: 43px;
+     font-size: 18px;
+   }
+   .task-details{
+       width: 100%;
+       height: 43px;
+       font-size: 18px;
+   }
+   .date{
+      width: 48%;
+      height: 43px;
+      font-size: 18px;
+   }
+   #add-btn{
+      height: 43px;
+      font-size: 18px;
+   }
+   .small-heading{
+    font-size: 25px;
+    margin: 40px 0px;
+    font-weight: 600;
+   }
+   .box_body1, .box_body2{
+        font-size: 18px;
+    }
+
+    .body_item1{
+        width: 100%;
+    }
+
+    .body_item3{
+        width: 80px;
+    }
+}
